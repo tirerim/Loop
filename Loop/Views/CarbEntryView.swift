@@ -173,9 +173,9 @@ extension CarbEntryView {
     private func warningText(for warning: CarbEntryViewModel.Warning) -> String {
         switch warning {
         case .entryIsMissedMeal:
-            return NSLocalizedString("Loop has detected an missed meal and estimated its size. Edit the carb amount to match the amount of any carbs you may have eaten.", comment: "Warning displayed when user is adding a meal from an missed meal notification")
+            return NSLocalizedString("Loop has detected a missed meal and estimated its size. Edit the carb amount to match the amount of any carbs you may have eaten.", comment: "Warning displayed when user is adding a meal from an missed meal notification")
         case .overrideInProgress:
-            return NSLocalizedString("An active override is modifying your carb ratio and insulin sensitivity. If you don't want this to affect your bolus calculation and projected glucose, consider turning off the override.", comment: "Warning to ensure the carb entry is accurate during an override")
+            return NSLocalizedString("Override is active", comment: "Mostly useless warning")
         }
     }
     
